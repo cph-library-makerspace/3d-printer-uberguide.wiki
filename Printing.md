@@ -23,9 +23,11 @@ Ready >> Manual >> In/Out >> 20mm
 ```
 Repeat until the only filament/color coming out of the nozzle is the new one. Adjust the temperature to that of the current filament if you are immediately starting the print, or set it to zero if you are not immediately starting it.
 
+Be sure to put away the unused filament roll in the corresponding labeled vacuum-seal bag before placing it in the corresponding plastic bin in the filament cabinet. There are instructions in the vacuum sealing system box (green box) on using the vacuum pump to empty the air from the filament bags before storage.
+
 ### Leveling and Z-offset
 It is generally a good practice to level the printer and set the z-offset (distance between nozzle and print bed) before every print. 
-While you may find a different workflow that works for you to reliably level the printers, I have generally found that running an autolevel, manually leveling/setting z-offset, then autoleveling again works sufficiently. 
+While you may find a different workflow that works for you to reliably level the printers, I have generally found that running an auto-level, manually leveling/setting z-offset, then auto-leveling again works sufficiently. 
 To get to the bed leveling menu:
 ```
 Settings >> Leveling
