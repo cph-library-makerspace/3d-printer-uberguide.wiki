@@ -19,5 +19,5 @@ If the print is displaying evidence of underextrusion (not enough plastic is com
 A cold pull where the nozzle is heated up to the melting point if the filament with a piece of filament in the extruder, then it is allowed to cool slightly below the print temperature before pulling the filament out, hopefully with burnt and clogged plastic in tow.
 
 ### Temperature fluctuations
-If the bed or nozzle are failing to maintain a consistent temperature, run the gcode provided in this repository for either PLA or PETG depending on the main filament used in the problematic printer at the time of the issue. 
-This gcode file will run a PID tune to calibrate the thermistor (temperature sensor).
+If the bed or nozzle are failing to maintain a consistent temperature, run the `gcode` provided in this repository for either PLA or PETG depending on the main filament used in the problematic printer at the time of the issue. 
+This `gcode` file will run a PID tune to calibrate the thermistor (temperature sensor).
