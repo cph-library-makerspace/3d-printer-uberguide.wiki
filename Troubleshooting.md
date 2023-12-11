@@ -5,6 +5,7 @@ If the filament appears jammed or clogged, you may need to partially or fully di
 Helpful videos:
 
 https://www.youtube.com/watch?v=0goTwwAVb58
+
 https://www.youtube.com/watch?v=6T993A2laSc&t=132s
 
 ### Poor bed adhesion
