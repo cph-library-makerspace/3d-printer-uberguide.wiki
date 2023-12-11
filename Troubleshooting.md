@@ -2,6 +2,7 @@ These 3D printers often have the same recurring issues. Listed are the trial-and
 
 ### Filament jam
 If the filament appears jammed or clogged, you may need to partially or fully disassemble the print head to remove the clogged plastic.
+
 Helpful videos:
 
 https://www.youtube.com/watch?v=0goTwwAVb58
