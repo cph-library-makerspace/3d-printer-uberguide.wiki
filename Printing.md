@@ -11,7 +11,7 @@ Download the file you wish to print and open it in creality slicer. Select the p
 
 ## Print setup
 ### Filament change
-Before starting a print, if the filament for the requested print is different than the one currently in place, heat the print head to the melting point of the current filament listed on the roll, typically 220C for PLA and 235C for PETG.
+Before starting a print, if the filament for the requested print is different than the one currently in place, heat the print head to the melting point of the current filament listed on the roll, typically `220C` for PLA and `235C` for PETG.
 ```
 Ready >> Manual >> Nozzle temp.
 ```
