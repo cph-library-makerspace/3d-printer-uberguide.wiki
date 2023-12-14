@@ -1,6 +1,6 @@
 ## Model slicing
 Download the file you wish to print and open it in creality slicer. Select the printer profile matching the printer you will be using. Generally, the Ender 3 S1 Pro produces higher quality prints and should be favored over the Plus if the model fits on it and it is available for use. Especially if you are printing multiple models at the same time, the right-click `arrange` function is incredibly useful in most efficiently arranging the models. Ensure that the bottom of the model(s) is flat against the surface and that the print is best oriented for printability and strength. Generally, a model is stronger in the direction perpendicular to the layers. Ensure that in the chosen orientation, there are as few overhangs as possible. While most of the settings can be left as-is, for your chosen print quality profile:
-### Slicer settings (advanced settings):
+### Slicer settings (advanced settings)
 **Temperature:** `210C` nozzle and `50C` bed for PLA, `235C` nozzle and `70C` bed for PETG. For better layer adhesion, consider using a `5C` higher initial temperature
 
 **Infill:** `10%` for decorative prints, `20%` for durable prints, `30-50%` for mechanically important prints, and `100%` for extremely stress-intensive prints.
