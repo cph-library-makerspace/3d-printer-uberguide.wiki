@@ -25,7 +25,7 @@ This `gcode` file will run a PID tune to calibrate the thermistor (temperature s
 ## Firmware Update
 If there is a new official Creality firmware release (which doesn't happen all too often), the process to install the (stock) firmware is extremely roundabout and was very confusing.
 
-Official documentation for Ender 3 S1 Plus firmware update (taken from `Ender-3S1Plus_HWv24S1_301_SWV2.0.8.28F4_F401_FDM_LASER_Japanese_Korean` release from November 28, 2023):
+### Official documentation for Ender 3 S1 Plus firmware update (taken from `Ender-3S1Plus_HWv24S1_301_SWV2.0.8.28F4_F401_FDM_LASER_Japanese_Korean` release from November 28, 2023):
 ```
 Printer: Ender-3 S1 Plus
 Motherboard main control chip version: STM32F401
@@ -50,7 +50,7 @@ video tutorial：
 https://www.crealitycloud.com/post-detail/6260f8046a165bebd55811fb
 ```
 
-Official documentation for Ender 3 S1 Pro firmware update (taken from `Ender-3 S1_Pro_JPN KR_HWv24S1_301_SWV2.0.8.28F4_F401_FDM_LASER` release from October 27, 2023):
+### Official documentation for Ender 3 S1 Pro firmware update (taken from `Ender-3 S1_Pro_JPN KR_HWv24S1_301_SWV2.0.8.28F4_F401_FDM_LASER` release from October 27, 2023):
 ```
 Printer: Ender-3 S1 Pro
 Motherboard main control chip version: STM32F401
