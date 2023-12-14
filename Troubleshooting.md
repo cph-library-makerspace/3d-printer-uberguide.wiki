@@ -76,4 +76,4 @@ https://www.crealitycloud.com/post-detail/6260f8046a165bebd55811fb
 ```
 ### Additional firmware update notes
 The instructions for the display firmware update fail to mention that the display module must be removed from the printer and the back unscrewed and removed to expose the hidden micro-SD card slot. The display slides off of the printer when pushed from the bottom of the display towards the top. Also, it is very important that the display firmware is updated first or the printer may be 
-bricked" (it will be very broken).
+"bricked" (it will be very broken).
