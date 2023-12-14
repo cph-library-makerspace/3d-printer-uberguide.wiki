@@ -29,15 +29,7 @@ Official documentation for Ender 3 S1 Plus firmware update (taken from `Ender-3S
 ```
 Printer: Ender-3 S1 Plus
 Motherboard main control chip version: STM32F401
-Notes: 
-  The firmware is Ender-3 S1 Plus update version, Supports Japanese and Korean, support adding laser printing module, after updating, you can switch between FDM and laser printing. Please confirm the main control chip model before updating the firmware。
 
-Firmware update contents:
-    1. New model picture preview function
-    2. Support high-speed printing (160mm/s) & optimization of vibration pattern
-    3. Support automatic PID setting
-    4. Display/edit leveling data
-  
 Display firmware update：
     1. Format the TF card on the computer side, and select 4096 for the allocation unit size.
     2. Put the file "private" 、“DWIN_SET”and “firmware.zlib”into the TF card at
@@ -62,15 +54,7 @@ Official documentation for Ender 3 S1 Pro firmware update (taken from `Ender-3 S
 ```
 Printer: Ender-3 S1 Pro
 Motherboard main control chip version: STM32F401
-Notes: 
-  The firmware is Ender-3 S1 Pro update version, Supports Japanese and Korean, support adding laser printing module, after updating, you can switch between FDM and laser printing. Please confirm the main control chip model before updating the firmware, only support the model whose main control chip is F401 version.
 
-Firmware update contents:
-    1. New model picture preview function
-    2. Support high-speed printing (160mm/s) & optimization of vibration pattern
-    3. Support automatic PID setting
-    4. Display/edit leveling data
-  
 Display firmware update：
     1. Format the TF card on the computer side, and select 4096 for the allocation unit size.
     2. Put the file "private" 、“DWIN_SET”and “firmware.zlib”into the TF card at
