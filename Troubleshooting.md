@@ -10,7 +10,10 @@ https://www.youtube.com/watch?v=0goTwwAVb58
 https://www.youtube.com/watch?v=6T993A2laSc&t=132s
 
 ## Poor bed adhesion
-If the print is not properly adhering to the bed, raising the initial bed temperature to `5C` above the standard print temperature may help. Additionally, the Z offset may be lowered to increase the "squish" of the first layer, thereby increasing bed adhesion.
+If the print is not properly adhering to the bed, raising the initial bed temperature to `5C` above the standard print temperature may help. Additionally, the Z offset may be lowered to increase the "squish" of the first layer, thereby increasing bed adhesion. It is also possible that the filament being used is too wet.
+
+## Filament is too wet
+If the filament bubbles and hisses as it is extruded and bed/layer adhesion is poor, the filament may be too wet from moisture in the air. Load the roll into the filament dryer and turn it on.
 
 ## Underextrusion
 If the print is displaying evidence of underextrusion (not enough plastic is coming out, laying down plastic in an inconsistent string of beads) there are two likely culprits:
