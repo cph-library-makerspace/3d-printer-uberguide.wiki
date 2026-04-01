@@ -11,36 +11,45 @@ Download the file you wish to print and open it in creality slicer. Select the p
 
 ## Print setup
 ### Filament change
-Before starting a print, if the filament for the requested print is different than the one currently in place, heat the print head to the melting point of the current filament listed on the roll, typically `220C` for PLA and `235C` for PETG.
+Before starting a print, if the filament for the requested print is different than the one currently in place, heat the print head to the melting point of the current filament listed on the roll, typically `200-220C` for PLA and `235C` for PETG. There are presets available in the Sonic Pad's Preheating menu for both PLA and PETG that can be customized.
 ```
-Ready >> Manual >> Nozzle temp.
+Preheating >> Preheating
 ```
 Hold the filament gear release switch on top of the print head, remove the previous filament roll and adjust the temperature to the melting point of the new filament roll if it is higher than the previous filament. 
 However, if the melting point of the new filament is lower (ie. going from PETG to PLA), leave the temperature at the melting point of the previous filament.
 Hold the gear release switch, insert the filament and while still holding the gear release switch, push the filament in until filament starts coming out the nozzle. Then do the following:
 ```
-Ready >> Manual >> In/Out >> 20mm
+Home >> Control >> Extrusion >> Select travel distance (mm): 25 >> Extrusion speed setting: Normal >> Extrude
 ```
 Repeat until the only filament/color coming out of the nozzle is the new one. Adjust the temperature to that of the current filament if you are immediately starting the print, or set it to zero if you are not immediately starting it.
 
 Be sure to put away the unused filament roll in the corresponding labeled vacuum-seal bag before placing it in the corresponding plastic bin in the filament cabinet. There are instructions in the vacuum sealing system box (green box) on using the vacuum pump to empty the air from the filament bags before storage.
 
 ### Leveling and Z-offset
-It is generally a good practice to level the printer and set the z-offset (distance between nozzle and print bed) before every print. 
-While you may find a different workflow that works for you to reliably level the printers, I have generally found that running an auto-level, manually leveling/setting z-offset, then auto-leveling again works sufficiently. 
-To get to the bed leveling menu:
-```
-Settings >> Leveling
-```
-In the `AUTO. LVL.` menu, press start to run the auto level. Then press `AUX. LVL.` and first select sector 1, adjusting the z-offset up or down as needed such that the distance between the nozzle and the print bed creates a very small but noticable amount of friction on a piece of paper. 
-Then, select each corner sector, adjusting the bed leveling knobs as needed to achieve the same friction on the paper. 
-Check back on the z-offset for sector 1 and adjust again. Follow this up with a final autolevel.
+It is generally a good practice to level the printer and set the z-offset (distance between nozzle and print bed) before every print. It is best to configure these settings with the nozzle and bed temperatures of the filament you intend to print with.
+While you may find a different workflow that works for you to reliably level the printers, The Sonic Pad recommends running probe calibration, followed by bed screw adjustment, and lastly bed mesh calibration.
 
+#### Probe Calibration
+```
+Home >> Configure >> Leveling >> Probe calibration
+```
+Press the Z up and down arrows to adjust the z-offset up or down as needed such that the distance between the nozzle and the print bed creates a very small but noticable amount of friction on a piece of paper. It helps to start with larger increments and advance to smaller and smaller increments as the nozzle gets closer to the bed.
+
+#### Manual leveling
+```
+Home >> Configure >> Manual level
+```
+Select each corner sector, adjusting the bed leveling knobs as needed to achieve the same friction on the paper as in the Probe Calibration step. 
+
+#### Auto leveling
+```
+Home >> Configure >> Auto level >> Start calibration
+```
 ### Starting the print
-Make sure the SD card is inserted. Apply a thin layer of glue stick to the area of the bed that the print will be printed on. 
+Make sure the USB stick is inserted to the Sonic Pad. Apply a thin layer of glue stick to the area of the bed that the print will be printed on. 
 If there is a large buildup of glue on the bed you may want to rinse and dry it before applying fresh glue. To start the print:
 ```
-Print >> [print file name] >> [start symbol]
+Home >> Print >> USB Stick >> [print file name] >> [printer symbol]
 ```
 Once the bed and nozzle area heated, stand ready to pull away any stray plastic that has oozed from the nozzle to prevent it getting in the way of printing. Keep an eye on the print for the first few minutes to watch for failures or issues.
 
@@ -55,7 +64,7 @@ The email should look something like this:
 ```
 Subject line: Your 3D print is complete
 Hello,
-The model that you requested to be printed in the Library Makerspace has been completed! You can pick it up at the library front desk.
+The model that you requested to be printed in the Library Makerspace has been completed! You can pick it up in the Makerspace on the 2nd floor of the library.
 Happy making, 
 The Makerspace Team
 ```
